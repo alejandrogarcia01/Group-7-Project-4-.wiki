@@ -1,1 +1,0 @@
-this an attempt at attaching our OKR 
