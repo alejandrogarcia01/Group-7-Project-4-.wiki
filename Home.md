@@ -11,13 +11,11 @@ Our goal is to give people back their freedom and control over their internet ex
 
 1.B.2 Idea Origination
 
-The idea for Eclipso originated from our classroom discussions and observations of broader industry trends. Our founding members first became aware of the erosion of online privacy through our coursework in computer ethics. We came to understand how governments and corporations all around the world exploit metadata, browsing data, and user behavior for profit—governments, in particular, seeking advanced methods of control.
+The idea for Eclipso originated from a discussion in our CS 230 when we were reviewing data privacy case studies. Our team first realized of the need for online privacy through the Google Street View Wi-Fi collection court case. Google unintentionally collected Wi-Fi headers from private networks. This instance of invasion of privacy led us to the realization that there was a real need for privacy in the modern world. 
 
-A key moment of realization came from studying the Google Street View case, where the company unintentionally collected Wi-Fi headers from private networks. This incident demonstrated how even basic metadata can leak sensitive information without users ever being aware of it. It highlighted to us how fragile privacy truly is, and how vulnerable individuals are when headers and network traces can be intercepted so easily.
+Governments and corporations around the globe exploit metadata, browsing data, and user behavior for profit. Governments have a strong interest in seeking advanced methods of control. When we learned about companies like Palantir building surveillance infrastructure for governments, we realized everyday people need accessible tools to protect themselves.
 
-With the growth of surveillance-driven technology companies like Palantir Technologies, the urgency for companies like Eclipso became clear. Palantir is establishing itself as the U.S. government's "operating system" and is expanding its role in large-scale intelligence analysis. While marketed as tools for national security, their platforms raise real concerns about privacy and the concentration of power in the hands of a select few. This problem of data exploitation represents a perverse element of the current internet structure, where user rights are routinely undermined.
-
-Eclipso exists to combat the misuse of private data. Our hybrid solution combines VPN encryption, header obfuscation, and ad/tracker blocking to shield users from browser fingerprinting and metadata analysis. The origination of Eclipso arose not only from personal necessity but from societal urgency. We cannot allow surveillance to become synonymous with infrastructure; instead, we aim to foster privacy and autonomy for individuals.
+Eclipso exists to give users back their control over their private data. Our company combines VPN encryption, header obfuscation, and ad/tracker blocking to prevent browser fingerprinting and metadata collection. We've also built in the EU's right to deletion as a core feature—users can permanently delete all their data with one click. With some U.S. states now implementing similar laws like the California Privacy Rights Act, Eclipso hopes to set the standard for privacy tools.
 
 1.B.3 Purpose / Values / Mission
 
