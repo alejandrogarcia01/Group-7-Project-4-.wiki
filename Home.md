@@ -45,7 +45,7 @@ In the long term (5+ years), we hope Eclipso will be seen as a platform that peo
 
 1.C Strategy with Ethical Impacts and Safeguards
 
-OKR 1 – Misuse Prevention
+OKR 1 – [Header Ob](https://github.com/alejandrogarcia01/Group-7-Project-4-/wiki/OKR-‐-header-ob)
 
 OKR 2 – Fair Access to Privacy Tools
 
