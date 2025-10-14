@@ -6,7 +6,7 @@
 Stakeholder | Financial Risk | Privacy Risk | Conflicting Interest Risk | Violation of Rights
 -- | -- | -- | -- | --
 Eclipso | Mid | Mid | Mid | Mid
-Customer (Eclipso) | Low | High | Mid | High
+Customer | Low | High | Mid | High
 Organization | Mid | Mid | High | Mid
 ISPs/Carriers | Low | Low | High | Low
 Government | Low | Low | High | Low
