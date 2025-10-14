@@ -1,8 +1,10 @@
 1. Ethical Business Plan
 1.A Company Name
+
 Eclipso Technologies, Inc.
 
 1.B Long-Term Vision
+
 1.B.1 Goals
 
 Our goal is to give people back their freedom and control over their internet experience. We’ve combined privacy, security, and an ad-free internet into one affordable and seamless solution. Our internet has become infested with ads, scams, and malicious actors, making the online experience unsafe and infuriating. Eclispo envisions a clean internet that is free from surveillance, malicious ads, and barriers. Our VPN + adblocker combo provides advanced header obfuscation, strong interoperability, and sturdy privacy protections. This allows our users to browse the internet safely and without compromise.
@@ -20,6 +22,7 @@ Eclipso exists to combat the misuse of private data. Our hybrid solution combine
 1.B.3 Purpose / Values / Mission
 
 Purpose
+
 Eclipso exists to provide users with a truly private and secure online experience. While most VPNs only hide the IP address, they leave behind header metadata that can still be used to fingerprint and track individuals. Our purpose is to close this gap by combining strong encryption, Header Obfuscation, and ad/tracker blocking. This way, users are protected not only from surveillance and data collection, but also from the constant noise of invasive ads and harmful scripts.
 
 Values
@@ -33,6 +36,7 @@ Fair Access — Eclipso is designed to be useful for everyone, not only those wi
 Balance of Protection & Responsibility — Our goal is to protect regular users who simply want privacy for everyday browsing, work, or study. At the same time, we cannot ignore that VPNs are sometimes used for scams or attacks. Eclipso will take steps to block harmful activity without breaking the trust of honest users.
 
 Mission
+
 In the short term (1–3 years), we want to deliver a VPN + AdBlock app that is easy to set up and use, so that everyday people can protect their privacy without needing technical skills.
 In the long term (5+ years), we hope Eclipso will be seen as a platform that people can trust—not just for technical features like Header Obfuscation, but also because we are open about how we run the service and responsible in how we handle abuse.
 
