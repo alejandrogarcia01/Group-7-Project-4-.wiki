@@ -50,7 +50,7 @@ OKR 1 – [Header Ob](https://github.com/alejandrogarcia01/Group-7-Project-4-/wi
 OKR 2 – [Trust](https://github.com/alejandrogarcia01/Group-7-Project-4-/wiki/OKR-Trust)
 
 
-OKR 3 – Transparency and Accountability
+OKR 3 – [Fair and Equal Access to Online Privacy and Ad Protection Tools](https://github.com/alejandrogarcia01/Group-7-Project-4-/wiki/OKR-‐-Fair-and-Equal-Access-to-Online-Privacy-and-Ad-Protection-Tools)
 
 
 
