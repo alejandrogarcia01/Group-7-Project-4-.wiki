@@ -47,7 +47,7 @@ In the long term (5+ years), we hope Eclipso will be seen as a platform that peo
 
 OKR 1 – [Header Ob](https://github.com/alejandrogarcia01/Group-7-Project-4-/wiki/OKR-‐-header-ob)
 
-OKR 2 – Fair Access to Privacy Tools
+OKR 2 – [Trust](https://github.com/alejandrogarcia01/Group-7-Project-4-/wiki/OKR-Trust)
 
 
 OKR 3 – Transparency and Accountability
