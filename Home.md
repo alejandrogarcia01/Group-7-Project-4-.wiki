@@ -5,6 +5,7 @@ Eclipso Technologies, Inc.
 1.B Long-Term Vision
 1.B.1 Goals
 
+Our goal is to give people back their freedom and control over their internet experience. We’ve combined privacy, security, and an ad-free internet into one affordable and seamless solution. Our internet has become infested with ads, scams, and malicious actors, making the online experience unsafe and infuriating. Eclispo envisions a clean internet that is free from surveillance, malicious ads, and barriers. Our VPN + adblocker combo provides advanced header obfuscation, strong interoperability, and sturdy privacy protections. This allows our users to browse the internet safely and without compromise.
 
 1.B.2 Idea Origination
 
