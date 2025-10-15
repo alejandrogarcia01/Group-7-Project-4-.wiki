@@ -1643,7 +1643,7 @@ Symbol'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman
 "Liberation Serif",serif;mso-bidi-font-family:"Lucida Sans"'>Seven 'no log' VPN
 providers accused of leaking – yup, you guessed it – 1.2TB of user logs onto
 the internet</span></em>. The Register. Retrieved October 12, 2025, from <a
-href="https://www.theregister.com/2020/07/17/ufo_vpn_database/?utm_source=chatgpt.com"
+href="https://www.theregister.com/2020/07/17/ufo_vpn_database"
 target="_new">https://www.theregister.com/2020/07/17/ufo_vpn_database/</a> <o:p></o:p></p>
 
 <span style='font-size:12.0pt;font-family:"Liberation Serif",serif;mso-fareast-font-family:
@@ -1652,7 +1652,7 @@ ZH-CN;mso-bidi-language:HI'>Orphanides, K.G. 2020. <em><span style='font-family:
 "Liberation Serif",serif;mso-bidi-font-family:"Lucida Sans"'>Free VPNs are a
 privacy nightmare. You shouldn’t download them</span></em>. WIRED. Retrieved
 October 12, 2025 from <a
-href="https://www.wired.com/story/free-vpn-android-ios-privacy/?utm_source=chatgpt.com"
+href="https://www.wired.com/story/free-vpn-android-ios-privacy"
 target="_new">https://www.wired.com/story/free-vpn-android-ios-privacy/</a></span><!--EndFragment-->
 </body>
 
