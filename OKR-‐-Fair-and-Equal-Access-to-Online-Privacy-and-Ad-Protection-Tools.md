@@ -1631,7 +1631,7 @@ Symbol'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman
 "Liberation Serif",serif;mso-bidi-font-family:"Lucida Sans"'>UFO VPN Data
 Exposure Exposes Millions of Users.</span></em> Comparitech. Retrieved October
 12, 2025 from <a
-href="https://www.comparitech.com/blog/vpn-privacy/ufo-vpn-data-exposure/?utm_source=chatgpt.com"
+href="https://www.comparitech.com/blog/vpn-privacy/ufo-vpn-data-exposure"
 target="_new">https://www.comparitech.com/blog/vpn-privacy/ufo-vpn-data-exposure/</a>
 <o:p></o:p></p>
 
