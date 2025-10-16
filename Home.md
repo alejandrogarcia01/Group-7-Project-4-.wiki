@@ -51,7 +51,7 @@ Eclipso seeks to innovate while keeping its services affordable and inclusive. B
 
 1.C Strategy with Ethical Impacts and Safeguards
 
-OKR 1 – [Header Obfuscation and Interoperability](https://github.com/alejandrogarcia01/Group-7-Project-4-/wiki/OKR-‐-header-ob)
+OKR 1 – [Header Obfuscation and Interoperability](https://github.com/alejandrogarcia01/Group-7-Project-4-/wiki/Header-Obfuscation-and-Interoperability)
 
 OKR 2 – [Trust](https://github.com/alejandrogarcia01/Group-7-Project-4-/wiki/OKR-Trust)
 
