@@ -40,6 +40,14 @@ In the long term (5+ years), we hope Eclipso will be seen as a platform that peo
 
 1.B.4 Key Questions
 
+* How can Eclipso most effectively strengthen global digital security while ensuring private and unrestricted internet access for all users?
+Eclipso aims to empower individuals everywhere to browse freely and safely, even in regions with high censorship or surveillance. This question guides the company’s core mission of defending the open and secure internet as a universal right.
+
+* How can we build and maintain user trust through transparency, strong encryption, and ethical data practices?
+Trust is the foundation of privacy-based services, so Eclipso must continuously prove its commitment to honesty and user protection. This includes clear communication, open-source transparency, and zero data-logging policies that uphold user confidence.
+
+* How can Eclipso balance innovation and accessibility to make advanced security tools available to everyone, regardless of location or income?
+Eclipso seeks to innovate while keeping its services affordable and inclusive. By focusing on equitable design and scalable infrastructure, the company ensures that security and privacy are not luxuries, but accessible to all users globally.
 
 1.C Strategy with Ethical Impacts and Safeguards
 
