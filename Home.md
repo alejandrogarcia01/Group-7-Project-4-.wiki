@@ -69,7 +69,6 @@ OKR 3 – [Fair and Equal Access to Online Privacy and Ad Protection Tools](http
 2.C Culture in 6 Words
 
 
-3. Ethics Policy
-3.A Core Items
+3. Ethics Policy                                                                                                                                       3.A Core Items
 
 3.B Ethics Board
