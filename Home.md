@@ -70,5 +70,14 @@ OKR 3 – [Fair and Equal Access to Online Privacy and Ad Protection Tools](http
 
 
 3. Ethics Policy                                                                                                                                       3.A Core Items
+1. Transparency
+     We maintain honesty and openness with our users and stakeholders. Eclipso publishes quarterly transparency reports and provides clear in-app notices for any policy or risk changes, which ensures users can make informed decisions about their privacy.
+
+2. Privacy
+ Eclipso enforces a very strict no logging policy to protect our user’s anonymity. No user will have their data, browsing history, or any identifying information stored. All VPN traffic is encrypted and processed using volatile memory (RAM), this ensures that no session data remains after disconnection.
+
+3. Security
+Our systems use advanced encryption, header obfuscation, and interoperability testing to safeguard data across all networks and devices. Regular independent audits verify compliance with global compliance with global cybersecurity standards.
+
 
 3.B Ethics Board
