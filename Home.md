@@ -70,6 +70,7 @@ OKR 3 – [Fair and Equal Access to Online Privacy and Ad Protection Tools](http
 
 
 3. Ethics Policy                                                                                                                                       3.A Core Items
+
 1. Transparency
      We maintain honesty and openness with our users and stakeholders. Eclipso publishes quarterly transparency reports and provides clear in-app notices for any policy or risk changes, which ensures users can make informed decisions about their privacy.
 
