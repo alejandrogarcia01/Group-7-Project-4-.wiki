@@ -1360,9 +1360,8 @@ ul
 break-word'>
 <!--StartFragment-->
 
-<p class=MsoBodyText><strong><span style='font-family:"Liberation Serif",serif;
-mso-bidi-font-family:"Lucida Sans"'>Objective: Fair and Equal Access to Online
-Privacy and Ad Protection Tools</span></strong><o:p></o:p></p>
+<p class=MsoBodyText><span style='font-family:"Liberation Serif",serif;
+mso-bidi-font-family:"Lucida Sans"'>1.C.3.1 OKR 3 Objective and Key Result</span><o:p></o:p></p>
 
 <p class=MsoBodyText>Our objective at Eclipso is to ensure fair, equal access
 to the internet. Regardless of social standing or geographical location. We
@@ -1399,7 +1398,7 @@ information being leaked.<br style='mso-special-character:line-break'>
 <![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
 <![endif]><o:p></o:p></p>
 
-<h3>Metrics for Success<o:p></o:p></h3>
+<span>1.C.3.2 Metric(s) and Experiment(s)</span>
 
 <p class=MsoBodyText>To measure the effectiveness of these ventures, we will
 rely on <strong><span style='font-family:"Liberation Serif",serif;mso-bidi-font-family:
@@ -1500,7 +1499,7 @@ our design does not unintentionally exclude users in different areas.<o:p></o:p>
 inform our decisions, allowing us to move between different paths to make sure
 our service is the best for all our users, paying or not.<o:p></o:p></p>
 
-<h3>Ethical Impacts and Issues<o:p></o:p></h3>
+<span>1.C.3.3 Ethical Impacts and Issues</span>
 
 <p class=MsoBodyText>While our model promotes fairness, several ethical issues
 must be addressed:<o:p></o:p></p>
@@ -1621,7 +1620,7 @@ tab-stops:35.45pt'><br style='mso-special-character:line-break'>
 <![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
 <![endif]><o:p></o:p></p>
 
-<h3>Ethical Safeguards<o:p></o:p></h3>
+<span>1.C.3.4 Ethical Safeguards</span>
 
 <p class=MsoBodyText>To mitigate these risks, we will employ these following
 safeguards:<o:p></o:p></p>
