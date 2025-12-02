@@ -1691,14 +1691,64 @@ mso-border-bottom-alt:double gray .75pt;padding:0in 0in 0in 0in'>
 
 
  2. Cultural Policy
-2.A Core Values
 
-2.B Motivation
+<html>
+<span>2.A Core Values </span><br><br>
+<p>
+Eclipso was built on the principle of four core values which are privacy, transparency, security,
+and fairness. We applied what we learned in CS 230 when we studied the Google Street View
+Wi-Fi collection case where we saw how easy it was for private data to get collected without
+people knowing, and it made us realize that privacy protections have to be built into the
+technology itself. Especially now when companies sell user data for profit.
+We actually follow a strict no-logging policy, unlike other competitors in our niche. The VPN
+servers we operate use RAM memory that wipes all data as soon as users disconnect. These
+practices are similar to what protected Windscribe during their legal case in Greece. The EU's
+right to delete is being implemented as a core feature, allowing users to permanently delete all
+their data with just one click. Seeing how the California Privacy Rights Act gained traction and
+similar laws starting to appear in the U.S., we want Eclipso to be the public’s first choice in
+handling these cases.
+Our core value of transparency is crucial to our success. We plan to publish quarterly
+transparency reports showing how we handle government requests and ISP restrictions. There
+is more to security than encryption, it includes header obfuscation, interoperability testing across
+different networks and devices. We are committed to regular independent audits to verify we're
+making good on our word. Fairness is why we chose a freemium model. Our free tier provides
+the same core protections as premium because we think people in censorship strict societies or
+low-income regions deserve real privacy tools.
+</p>
 
 
-2.C Culture in 6 Words
+
+<span>2.B Motivation</span>
 
 
+<p>
+Our team at Eclipso takes great pride in knowing that anyone in a censored region can access
+information safely using Eclipso. We complete our mission every time when a user can browse
+without their entire search history being tracked and sold. There are companies like Palantir
+building surveillance infrastructure for governments that impose unfair and invasive activities on
+everyday people. As well as ISPs tracking every site people visit, so we realized that regular
+users are completely outmatched. We're building Eclipso because we think every possible user
+deserves privacy tools that actually work without the technical know how to use them.
+We're focusing our work on making header obfuscation work reliably across different ISPs and
+carriers. We expect to achieve over 95% connection success across 8 major ISPs. One of our
+biggest fears is becoming another VPN company that promises privacy but doesn't deliver. The
+UFO VPN breach showed how fast these shortcomings can happen when they ended up
+exposing millions of user records because of poor security practices. We refuse to hide an
+incident due to it harming our reputation, or secretly prioritize premium users until the free tier
+becomes unusable. We have seen these issues emerge from our competitors like when
+ProtonMail was compelled to provide user IP addresses after building their reputation on
+privacy, or the WIRED article showing how many free VPNs secretly collect data for advertisers.
+That's why we believed it necessary to build our ethics board with people like Andy Yen from
+ProtonVPN, and Eva Chen from Trend Micro. These are experts who have actually dealt with
+these exact pressures in the privacy and security space. We need these experts to help steer
+the ship when we travel through rough waters.
+</p>
+
+
+<span>2.C Culture in 6 Words</span>
+<p>Privacy without compromise, access for all</p>
+
+</html>
 3. Ethics Policy
 
 3.A Core Items
